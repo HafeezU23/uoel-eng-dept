@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Inter", sans-serif; /* Adding Inter as a bonus for better UI */
+}
+
